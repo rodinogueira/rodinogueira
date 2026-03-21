@@ -1,36 +1,34 @@
-# 👋 Olá! Eu sou o Rodrigo Nogueira 
+# Rodrigo Nogueira
 
-Sou um **Desenvolvedor Full Stack** apaixonado por tecnologia e inovação. Trabalho com a stack MERN e outras tecnologias modernas para criar soluções web escaláveis e interativas. 🚀
+Fundador da Saúde ao Lado | Fullstack Developer | MBA em Fullstack Development & DevOps
 
----
-
-## 🔧 **Tecnologias que Domino**
-- 💻 **Linguagens:** JavaScript, TypeScript  
-- 🌐 **Front-end:** React.js, HTML5, CSS3  
-- 🔧 **Back-end:** Node.js, Express.js  
-- 🛠️ **Banco de Dados:** MongoDB, SQL Server  
-- ☁️ **Cloud:** AWS  
+Desenvolvedor Fullstack focado na construção de ecossistemas escaláveis e arquiteturas de alta performance. Com sólida experiência no ecossistema JavaScript e TypeScript, projeto soluções que unem engenharia de software de excelência a modelos de negócio inovadores no setor de HealthTech.
 
 ---
 
-## 🌟 **Sobre Mim**
-- 🔭 Atualmente trabalhando em projetos web escaláveis e interativos.  
-- 🌱 Explorando novas ferramentas como Next.js e React Native.  
-- 💬 Me pergunte sobre desenvolvimento Full Stack, APIs REST e boas práticas de código.  
+## **Tecnologias**
+- **Linguagens:** JavaScript, TypeScript  
+- **Front-end:** React.js, HTML5, CSS3  
+- **Back-end:** Node.js, Express.js  
+- **Banco de Dados:** MongoDB, SQL Server  
+- **Cloud:** AWS  
 
 ---
 
-## 📫 **Como Me Encontrar**
-- 🌐 [Meu Portfólio](https://portfolioweb2023.netlify.app)  
-- 📧 [rdg6design@gmail.com](mailto:rdg6design@gmail.com)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/rodrigosnogueira)  
-- 🐙 [GitHub](https://github.com/rodinogueira)  
+## **Atuação Profissional e Projetos**
+- Saúde ao Lado: Fundador e líder técnico da plataforma de monitoramento clínico e gestão de indicadores de saúde. Projeto selecionado para o processo de incubação USP/Cietec. saudeaolado.com.br.  
+- Google Play Store - Publicações: Desenvolvedor responsável pelo lançamento de aplicações mobile, incluindo o Leadium (Automação de Leads).  
+- Atuação em modelagem e transformação avançada de dados (Flat-to-Tree), além da implementação de arquiteturas orientadas a RAG (Retrieval-Augmented Generation) para aplicações inteligentes.
 
 ---
 
-## 🎯 **Estatísticas do GitHub**
+## **Como Me Encontrar**
+- [LinkedIn](https://www.linkedin.com/in/rodrigosnogueira) 
+---
+
+## **Estatísticas**
 ![Rodrigo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rodinogueira&show_icons=true&theme=radical) 
 
 ---
 
-✨ **Vamos criar algo incrível juntos? Conecte-se comigo!** ✨
+**Vamos criar algo incrível juntos? Conecte-se comigo!**
