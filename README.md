@@ -2,7 +2,7 @@
 
 Fundador da Saúde ao Lado | Fullstack Developer | MBA em Fullstack Development & DevOps
 
-Desenvolvedor Fullstack focado na construção de ecossistemas escaláveis e arquiteturas de alta performance. Com sólida experiência no ecossistema JavaScript e TypeScript, projeto soluções que unem engenharia de software de excelência a modelos de negócio inovadores no setor de HealthTech.
+Desenvolvedor Full Stack com foco na construção de ecossistemas escaláveis e arquiteturas de alta performance. Possuo sólida experiência no ecossistema JavaScript e TypeScript, desenvolvendo soluções que integram engenharia de software a modelos de negócio inovadores, especialmente no setor de HealthTech.
 
 ---
 
